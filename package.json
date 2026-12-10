@@ -1,0 +1,12 @@
+{
+  "name": "texas-holdem-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A no-wager Texas Hold'em hand-learning simulator",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
